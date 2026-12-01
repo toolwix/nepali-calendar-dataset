@@ -1,0 +1,27 @@
+{
+  "upload_type": "dataset",
+  "title": "Nepali Calendar (Bikram Sambat) to Gregorian 2000-2090 BS (1943-2034 AD)",
+  "description": "<p>Every day from 1 Baisakh 2000 BS (14 April 1943) to the last day of Chaitra 2090 BS (13 April 2034) with its Gregorian (AD) date. Also included: the length of every Nepali month and year, and the AD date of each Nepali New Year (1 Baisakh). Month names are given in English and Nepali (बैशाख, जेठ, असार ...).</p><p>Source: ToolWix, <a href=\"https://toolwix.com/date-converter/\">Date Converter</a>. Dataset card, method and sources: README.md.</p>",
+  "creators": [
+    {
+      "name": "ToolWix"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "nepali-calendar",
+    "bikram-sambat",
+    "nepali-date",
+    "date-conversion",
+    "calendar",
+    "nepal"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://toolwix.com/date-converter/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}
