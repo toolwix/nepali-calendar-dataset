@@ -24,6 +24,8 @@ configs:
 
 # Nepali Calendar (Bikram Sambat) to Gregorian, 2000-2090 BS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710413.svg)](https://doi.org/10.5281/zenodo.24710413)
+
 Every day from 1 Baisakh 2000 BS (14 April 1943) to the last day of Chaitra 2090 BS (13 April 2034) with its Gregorian (AD) date. Also included: the length of every Nepali month and year, and the AD date of each Nepali New Year (1 Baisakh). Month names are given in English and Nepali (बैशाख, जेठ, असार ...).
 
 The data comes from the same code as the free [Date Converter on ToolWix](https://toolwix.com/date-converter/), which converts dates between the Gregorian, Nepali, Hijri, Hebrew, Persian and Indian national calendars.
@@ -76,6 +78,12 @@ The script converts every BS date in the library's range to AD with the Date Con
 > Source: ToolWix, [Date Converter](https://toolwix.com/date-converter/)
 
 The month-length table comes from [nepali-date-converter](https://github.com/subeshb1/Nepali-Date) (MIT licence, copyright 2020 Subesh Bhandari).
+
+## Citation
+
+Archived on Zenodo with a permanent DOI that always points to the latest version: [10.5281/zenodo.24710413](https://doi.org/10.5281/zenodo.24710413). Each release also has its own version DOI, listed on the Zenodo page.
+
+> ToolWix (2026). *Nepali Calendar (Bikram Sambat) to Gregorian 2000-2090 BS (1943-2034 AD)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24710413
 
 ## Updates
 
